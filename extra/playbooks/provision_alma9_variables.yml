@@ -16,7 +16,7 @@ initial_packages:
   - ca-certificates
   - yum-utils
   - sendmail
-  - cockpit-pcp
+  #- cockpit-pcp
 yum_extra_groups:
   - "@base"
   - "@core"
@@ -30,7 +30,7 @@ yum_extra_packages:
   - make
   - nmap
   - chrony
-  - dkms
+  # - dkms
   - oddjob
   - oddjob-mkhomedir
   - parted
@@ -38,7 +38,7 @@ yum_extra_packages:
   - realmd
   - samba
   - samba-common
-  - screen
+  # - screen
   - smartmontools
   - sssd
   - sssd-tools
@@ -104,12 +104,12 @@ services:
   - name: sshd
     state: started
     enabled: true
-  - name: cockpit.socket
-    state: started
-    enabled: true
-  - name: pmlogger.service
-    state: started
-    enabled: true
+  # - name: cockpit.socket
+  #   state: started
+    # enabled: true
+  # - name: pmlogger.service
+  #   state: started
+  #   enabled: true
 sysctl:
   - key: net.ipv4.ip_forward
     value: 1

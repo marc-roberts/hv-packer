@@ -1,12 +1,12 @@
-install_epel:                  true
+install_epel:                  false
 install_webmin:                false
 install_hyperv:                true
-install_cockpit:               true
+install_cockpit:               false
 install_docker_workaround:     false
 install_kubernetes_workaround: false
-install_neofetch:              true
+install_neofetch:              false
 install_updates:               true
-install_extra_groups:          true
+install_extra_groups:          false
 docker_prepare:                false
 extra_device:                  ""
-install_motd:                  true
+install_motd:                  false

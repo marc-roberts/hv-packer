@@ -110,7 +110,7 @@ if (-not (Test-Path $template)) {
 # Validate packer template
 Write-Host "Validating Packer template..." -ForegroundColor $YELLOW
 try {
-    packer validate --var-file="$var_file" "$template"
+    .\extra\bin\packer validate --var-file="$var_file" "$template"
 } catch {
     Write-Host "Packer validate failed - exiting now!" -ForegroundColor $RED
     exit 1
@@ -127,7 +127,7 @@ if ($LASTEXITCODE -ne 0) {
 if ($Action -ne "verify") {
     Write-Host "Building Packer template..." -ForegroundColor $YELLOW
     try {
-        packer build --force --var-file="$var_file" "$template"
+        .\extra\bin\packer build --force --var-file="$var_file" "$template"
     }
     catch {
         Write-Host "Packer build failed - exiting now!" -ForegroundColor $RED
